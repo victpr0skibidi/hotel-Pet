@@ -1,10 +1,9 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue';
-import { RouterLink, useRoute, useRouter } from 'vue-router';
+import { RouterLink, useRoute } from 'vue-router';
 
 const API_URL = 'http://localhost:3000';
 const route = useRoute();
-const router = useRouter();
 
 const id = route.params.id;
 const editando = computed(() => Boolean(id));
