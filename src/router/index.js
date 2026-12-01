@@ -33,7 +33,7 @@ const router = createRouter({
       component: () => import('../views/TutoresView.vue'),
     },
     {
-      // precisa vir antes de '/tutores/:id'
+    
       path: '/tutores/novo',
       name: 'addTutor',
       component: () => import('../views/AddTutorView.vue'),
@@ -42,6 +42,21 @@ const router = createRouter({
       path: '/tutores/:id',
       name: 'detalhes-tutor',
       component: () => import('../views/TutorDetailsView.vue'),
+    },
+        {
+      path: '/fornecedores',
+      name: 'fornecedores',
+      component: () => import('../views/FornecedoresView.vue'),
+    },
+    {
+      path: '/fornecedores/novo',
+      name: 'addFornecedor',
+      component: () => import('../views/FornecedorFormView.vue'),
+    },
+    {
+      path: '/fornecedores/:id/editar',
+      name: 'editFornecedor',
+      component: () => import('../views/FornecedorFormView.vue'),
     },
   ],
 });
